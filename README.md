@@ -1,4 +1,4 @@
-# 💎 Expanse Tracker Premium
+# 💎 Expense Tracker Premium
 > **Full-Stack Enterprise Financial Dashboard | Spring Boot 3 & React 19**
 
 ![Expanse Dashboard Preview](screenshot/dashboard.png)
